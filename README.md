@@ -1,6 +1,5 @@
 # 🏗️ ArchitectAI — Requirements-to-Architecture Converter
 
-> **Project 6** from Prof. Satyajit Chakrabarti's Engineering AI Projects Series
 
 Paste a software/system requirements document and get an AI-generated **architecture diagram (Mermaid)**, **recommended tech stack**, **component breakdown**, and **design conflict / risk analysis** — all powered by Claude.
 
